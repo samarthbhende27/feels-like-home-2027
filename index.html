@@ -1,0 +1,490 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Some People Feel Like Home</title>
+
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="game.css">
+    <link rel="stylesheet" href="letter.css">
+    <link rel="stylesheet" href="finale.css">
+
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,500;0,600;1,500&family=Poppins:wght@300;400;500;600&family=Cormorant+Garamond:ital,wght@1,600&display=swap" rel="stylesheet">
+</head>
+
+<body>
+
+    <div id="goldParticles" aria-hidden="true"></div>
+    <div id="floatingLeaves" aria-hidden="true"></div>
+    <div class="sunlight"></div>
+
+    <!-- CHAPTER 1: WELCOME -->
+
+    <section id="welcome" class="page active">
+        <div class="welcome-content">
+
+            <div class="eyebrow reveal">
+                ✧ A LITTLE SOMETHING FOR YOU ✧
+            </div>
+
+            <div class="welcome-symbol reveal">🌿</div>
+
+            <h1 class="reveal">
+                Some People
+                <span>Feel Like Home.</span>
+            </h1>
+
+            <div class="gold-line reveal"></div>
+
+            <h2 class="reveal">
+                Well, hello CEO Madam!
+            </h2>
+
+            <p class="reveal">
+                Before another year becomes a memory,
+            </p>
+
+            <p class="reveal">
+                here's a little something for someone
+                who has been a wonderful part of mine.
+            </p>
+
+            <button id="enterBtn" class="primary-button reveal">
+                Come, let's revisit our little world →
+            </button>
+
+            <div class="welcome-footer reveal">
+                FROM CHILDHOOD · WITH GRATITUDE
+            </div>
+
+        </div>
+    </section>
+
+
+    <!-- CHAPTER 2: CHILDHOOD -->
+
+    <section id="friendshipPage" class="page">
+        <div class="chapter-container">
+
+            <div class="eyebrow">
+                ✧ WHERE IT ALL BEGAN ✧
+            </div>
+
+            <h1>
+                From Childhood
+                <span>to Now.</span>
+            </h1>
+
+            <p class="chapter-intro">
+                Annii, growing up changes so many things.
+                But some friendships remain a familiar
+                and beautiful part of our lives.
+            </p>
+
+            <div class="gold-line"></div>
+
+            <div class="memory-grid">
+
+                <button class="memory-card" data-memory="0">
+                    <span>🌱</span>
+                    <strong>Where We Began</strong>
+                    <small>Tap to discover</small>
+                </button>
+
+                <button class="memory-card" data-memory="1">
+                    <span>🐒</span>
+                    <strong>Our Little Chaos</strong>
+                    <small>Tap to discover</small>
+                </button>
+
+                <button class="memory-card" data-memory="2">
+                    <span>☕</span>
+                    <strong>Endless Conversations</strong>
+                    <small>Tap to discover</small>
+                </button>
+
+                <button class="memory-card" data-memory="3">
+                    <span>🌻</span>
+                    <strong>Growing Together</strong>
+                    <small>Tap to discover</small>
+                </button>
+
+            </div>
+
+            <div id="memoryMessage"
+                 class="emotional-message"
+                 aria-live="polite">
+
+                Every friendship has a story.
+                Here's a little of ours.
+
+            </div>
+
+            <div class="progress-track">
+                <div id="memoryProgress"></div>
+            </div>
+
+            <p id="memoryCount" class="counter">
+                0 of 4 memories discovered
+            </p>
+
+            <button id="friendshipNext"
+                    class="primary-button" disabled>
+                There's something more →
+            </button>
+
+            <button id="friendshipBack" class="quiet-button">
+                ← Previous chapter
+            </button>
+
+        </div>
+    </section>
+
+
+    <!-- CHAPTER 3: APPRECIATION -->
+
+    <section id="appreciationPage" class="page">
+        <div class="chapter-container">
+
+            <div class="eyebrow">
+                ✧ THE THINGS I TRULY APPRECIATE ✧
+            </div>
+
+            <h1>
+                The Beauty of
+                <span>Having You Around.</span>
+            </h1>
+
+            <p class="chapter-intro">
+                Annii, some things deserve to be said
+                more often, especially to the people
+                who make life a little brighter.
+            </p>
+
+            <div class="gold-line"></div>
+
+            <div class="appreciation-grid">
+
+                <button class="appreciation-card" data-card="0">
+                    <span>🤝</span>
+                    <strong>Your Support</strong>
+                    <small>Discover</small>
+                </button>
+
+                <button class="appreciation-card" data-card="1">
+                    <span>🌷</span>
+                    <strong>Your Understanding</strong>
+                    <small>Discover</small>
+                </button>
+
+                <button class="appreciation-card" data-card="2">
+                    <span>🦋</span>
+                    <strong>Being Ourselves</strong>
+                    <small>Discover</small>
+                </button>
+
+                <button class="appreciation-card" data-card="3">
+                    <span>🌈</span>
+                    <strong>Your Encouragement</strong>
+                    <small>Discover</small>
+                </button>
+
+                <button class="appreciation-card" data-card="4">
+                    <span>😂</span>
+                    <strong>Our Ridiculous Moments</strong>
+                    <small>Discover</small>
+                </button>
+
+                <button class="appreciation-card" data-card="5">
+                    <span>🏡</span>
+                    <strong>Our Friendship</strong>
+                    <small>Discover</small>
+                </button>
+
+            </div>
+
+            <div id="appreciationMessage"
+                 class="emotional-message"
+                 aria-live="polite">
+
+                It's often the smallest things
+                that mean the most.
+
+            </div>
+
+            <div class="progress-track">
+                <div id="appreciationProgress"></div>
+            </div>
+
+            <p id="appreciationCount" class="counter">
+                0 of 6 little things discovered
+            </p>
+
+            <button id="appreciationNext"
+                    class="primary-button" disabled>
+
+                Enough emotions. Time for some madness! →
+
+            </button>
+
+            <button id="appreciationBack" class="quiet-button">
+                ← Previous chapter
+            </button>
+
+        </div>
+    </section>
+
+
+    <!-- CHAPTER 4: GAME ENTRANCE -->
+
+    <section id="gameEntrance" class="page">
+        <div class="chapter-container">
+
+            <div class="eyebrow">
+                ✧ TWO MONKEYS, ONE FRIENDSHIP ✧
+            </div>
+
+            <div class="monkey-duo">
+                <span>🐒</span>
+                <span>🍌</span>
+                <span>🐒</span>
+            </div>
+
+            <h1>
+                Monkey
+                <span>Madness.</span>
+            </h1>
+
+            <h2>Annii vs Shmya</h2>
+
+            <p class="chapter-intro">
+                After all these years of fighting like monkeys,
+                it's finally time to settle one important question.
+            </p>
+
+            <h2>Who is the superior monkey?</h2>
+
+            <div class="gold-line"></div>
+
+            <div class="game-rules">
+                <p>🍌 Ordinary bananas = 1 point</p>
+                <p>✨ Golden bananas = 3 points</p>
+                <p>🏆 Three rounds of ridiculous competition</p>
+                <p>🎮 Use arrow keys or touch controls</p>
+            </div>
+
+            <button id="startGame" class="primary-button">
+                Challenge accepted! 🐒
+            </button>
+
+            <button id="gameBack" class="quiet-button">
+                ← Previous chapter
+            </button>
+
+        </div>
+    </section>
+
+
+    <!-- MONKEY MADNESS GAME -->
+
+    <section id="gamePage" class="page">
+
+        <div class="game-container">
+
+            <div class="eyebrow">
+                THE GREAT BANANA BATTLE
+            </div>
+
+            <h2>Monkey Madness</h2>
+
+            <div class="round-label" id="roundLabel">
+                Round 1 of 3
+            </div>
+
+            <div class="scoreboard">
+
+                <div class="score-card">
+                    <span>🐒 Annii</span>
+                    <strong id="playerScore">0</strong>
+                </div>
+
+                <div class="timer-card">
+                    <small>TIME LEFT</small>
+                    <strong id="gameTimer">30</strong>
+                </div>
+
+                <div class="score-card">
+                    <span>🐵 Shmya</span>
+                    <strong id="opponentScore">0</strong>
+                </div>
+
+            </div>
+
+            <div class="arena-wrapper">
+
+                <canvas id="gameCanvas"
+                        width="800"
+                        height="440"
+                        aria-label="Banana collecting game">
+                </canvas>
+
+                <div id="roundOverlay"
+                     class="round-overlay" hidden>
+
+                    <div class="overlay-content">
+
+                        <h2 id="roundTitle">
+                            Round Complete!
+                        </h2>
+
+                        <p id="roundMessage"></p>
+
+                        <button id="nextRound"
+                                class="primary-button">
+
+                            Next round →
+
+                        </button>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+            <div id="gameReaction" aria-live="polite">
+                Shmya: Annii, please show some mercy! 😂
+            </div>
+
+            <div class="game-controls">
+
+                <button id="moveLeft" aria-label="Move left">
+                    ←
+                </button>
+
+                <button id="pauseGame">
+                    Pause
+                </button>
+
+                <button id="moveRight" aria-label="Move right">
+                    →
+                </button>
+
+            </div>
+
+            <p class="control-hint">
+                Hold the arrows or drag your monkey to move.
+            </p>
+
+            <button id="quitGame" class="quiet-button">
+                ← Return to game entrance
+            </button>
+
+        </div>
+
+    </section>
+
+
+    <!-- GAME CELEBRATION -->
+
+    <section id="gameVictory" class="page">
+
+        <div id="gameConfetti"></div>
+
+        <div class="chapter-container">
+
+            <div class="eyebrow">
+                ✧ THE GREAT BANANA BATTLE IS OVER ✧
+            </div>
+
+            <div class="victory-trophy">🏆</div>
+
+            <h1 id="victoryHeading">
+                Congratulations,
+                <span>Annii!</span>
+            </h1>
+
+            <h2 id="victoryAward">
+                Supreme Banana Queen Annii
+            </h2>
+
+            <div class="gold-line"></div>
+
+            <div class="final-scoreboard">
+
+                <div>
+                    <small>ANNII</small>
+                    <strong id="finalPlayerScore">0</strong>
+                </div>
+
+                <div>
+                    <small>SHMYA</small>
+                    <strong id="finalOpponentScore">0</strong>
+                </div>
+
+            </div>
+
+            <p id="victoryReaction"
+               class="chapter-intro">
+            </p>
+
+            <p class="emotional-message">
+                Jokes apart, Annii, I'm grateful to have
+                a friend with whom I can be this
+                ridiculously silly. 💚
+            </p>
+
+            <button id="victoryNext" class="primary-button">
+                Now, a little something from my heart →
+            </button>
+
+            <button id="replayGame" class="quiet-button">
+                One more banana battle!
+            </button>
+
+        </div>
+
+    </section>
+
+
+    <!-- TEMPORARY LETTER PAGE -->
+
+    <section id="letterPage" class="page">
+
+        <div class="chapter-container">
+
+            <div class="eyebrow">
+                ✧ A FEW THINGS I DON'T SAY OFTEN ✧
+            </div>
+
+            <div class="welcome-symbol">💌</div>
+
+            <h1>
+                Things I
+                <span>Don't Say Often.</span>
+            </h1>
+
+            <p class="chapter-intro">
+                A little letter for my wonderful
+                childhood friend, Annii.
+            </p>
+
+            <button id="letterBack" class="quiet-button">
+                ← Previous chapter
+            </button>
+
+        </div>
+
+    </section>
+
+    <div id="transition"></div>
+
+    <script src="script.js"></script>
+    <script src="game.js"></script>
+    <script src="letter.js"></script>
+    <script src="finale.js"></script>
+
+</body>
+</html>

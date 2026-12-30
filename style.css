@@ -1,0 +1,530 @@
+:root {
+    --emerald: #214f3e;
+    --green: #52765d;
+    --sage: #8ba58a;
+    --gold: #b99b62;
+    --cream: #fffaf0;
+    --text: #4c6253;
+}
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    font-family: 'Poppins', sans-serif;
+    color: var(--text);
+    min-height: 100vh;
+    overflow-x: hidden;
+
+    background: linear-gradient(
+        125deg,
+        #fffaf0,
+        #e8eddf,
+        #f5ecd6,
+        #e1e9dc
+    );
+
+    background-size: 400% 400%;
+    animation: backgroundFlow 20s ease infinite;
+}
+
+button {
+    font-family: inherit;
+}
+
+button:focus-visible {
+    outline: 3px solid var(--gold);
+    outline-offset: 4px;
+}
+
+[hidden] {
+    display: none !important;
+}
+
+.page {
+    display: none;
+    position: relative;
+    min-height: 100vh;
+    min-height: 100svh;
+    padding: 60px 7%;
+    z-index: 2;
+}
+
+.page.active {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.welcome-content,
+.chapter-container {
+    width: 100%;
+    max-width: 1000px;
+    margin: auto;
+    text-align: center;
+}
+
+.eyebrow {
+    font-size: 11px;
+    letter-spacing: 4px;
+    color: #927648;
+    font-weight: 500;
+    margin-bottom: 30px;
+}
+
+h1 {
+    font-family: 'Playfair Display', Georgia, serif;
+    font-size: clamp(43px, 7vw, 95px);
+    font-weight: 500;
+    line-height: 1.15;
+    color: var(--emerald);
+}
+
+h1 span {
+    display: block;
+    font-style: italic;
+    color: var(--green);
+}
+
+h2 {
+    font-family: 'Playfair Display', Georgia, serif;
+    color: var(--emerald);
+    font-weight: 500;
+}
+
+.welcome-content h2 {
+    font-size: clamp(25px, 4vw, 38px);
+    margin: 25px auto;
+}
+
+.welcome-content p {
+    max-width: 600px;
+    margin: 5px auto;
+    font-size: 15px;
+    line-height: 2;
+}
+
+.welcome-symbol {
+    font-size: 65px;
+    margin: 20px auto;
+    animation: gentleFloat 4s ease-in-out infinite;
+}
+
+.gold-line {
+    width: 110px;
+    height: 2px;
+    margin: 30px auto;
+
+    background: linear-gradient(
+        90deg,
+        transparent,
+        var(--gold),
+        transparent
+    );
+}
+
+.welcome-footer {
+    margin-top: 45px;
+    font-size: 9px;
+    letter-spacing: 3px;
+    color: #927648;
+}
+
+
+/* BUTTONS */
+
+.primary-button {
+    display: block;
+    max-width: 100%;
+    margin: 30px auto 15px;
+    padding: 17px 30px;
+
+    border: 1px solid rgba(185,155,98,.5);
+    border-radius: 50px;
+
+    background: linear-gradient(
+        120deg,
+        #214f3e,
+        #426e55
+    );
+
+    color: #fff8e8;
+    font-size: 14px;
+    cursor: pointer;
+
+    box-shadow: 0 10px 30px rgba(33,79,62,.17);
+
+    transition:
+        transform .3s,
+        box-shadow .3s;
+}
+
+.primary-button:hover:not(:disabled) {
+    transform: translateY(-4px);
+    box-shadow: 0 15px 35px rgba(33,79,62,.25);
+}
+
+.primary-button:disabled {
+    opacity: .4;
+    cursor: not-allowed;
+}
+
+.quiet-button {
+    display: block;
+    margin: 20px auto;
+    padding: 12px;
+    background: transparent;
+    border: none;
+    color: var(--green);
+    font-size: 13px;
+    cursor: pointer;
+}
+
+
+/* AMBIENT EFFECTS */
+
+.sunlight {
+    position: fixed;
+    top: -250px;
+    right: -150px;
+    width: 850px;
+    height: 850px;
+
+    background: radial-gradient(
+        circle,
+        rgba(255,226,158,.35),
+        transparent 65%
+    );
+
+    pointer-events: none;
+    z-index: 0;
+
+    animation:
+        sunlightMove 12s ease-in-out infinite alternate;
+}
+
+#goldParticles,
+#floatingLeaves {
+    position: fixed;
+    inset: 0;
+    overflow: hidden;
+    pointer-events: none;
+    z-index: 1;
+}
+
+.gold-particle {
+    position: absolute;
+    top: 0;
+    border-radius: 50%;
+    background: #c4a66a;
+    box-shadow: 0 0 12px #e5c98e;
+    animation: particleFloat linear infinite;
+}
+
+.floating-leaf {
+    position: absolute;
+    top: -60px;
+    opacity: .3;
+    animation: leafFall linear infinite;
+}
+
+
+/* FRIENDSHIP CHAPTERS */
+
+.chapter-container {
+    animation: revealContent .9s ease both;
+}
+
+.chapter-container h1 {
+    font-size: clamp(38px, 6vw, 72px);
+}
+
+.chapter-intro {
+    max-width: 720px;
+    margin: 25px auto;
+    line-height: 1.9;
+    font-size: 15px;
+}
+
+.memory-grid,
+.appreciation-grid {
+    display: grid;
+    gap: 18px;
+    margin: 35px auto;
+}
+
+.memory-grid {
+    grid-template-columns: repeat(4, minmax(0,1fr));
+}
+
+.appreciation-grid {
+    grid-template-columns: repeat(3, minmax(0,1fr));
+    max-width: 850px;
+}
+
+.memory-card,
+.appreciation-card {
+    padding: 25px 15px;
+    min-height: 180px;
+
+    border-radius: 26px;
+    border: 1px solid rgba(185,155,98,.35);
+
+    background: linear-gradient(
+        135deg,
+        rgba(255,250,240,.9),
+        rgba(230,238,222,.65)
+    );
+
+    color: var(--emerald);
+    cursor: pointer;
+
+    box-shadow: 0 10px 30px rgba(33,79,62,.05);
+
+    transition:
+        transform .35s,
+        background .35s,
+        box-shadow .35s;
+}
+
+.memory-card:hover,
+.appreciation-card:hover {
+    transform: translateY(-7px);
+    box-shadow: 0 15px 35px rgba(33,79,62,.12);
+}
+
+.memory-card.discovered,
+.appreciation-card.discovered {
+    background: #dce9d9;
+    border-color: #729479;
+}
+
+.memory-card span,
+.appreciation-card span {
+    display: block;
+    font-size: 43px;
+    animation: gentleFloat 4s ease-in-out infinite;
+}
+
+.memory-card strong,
+.appreciation-card strong {
+    display: block;
+    font-family: 'Playfair Display', Georgia, serif;
+    font-size: 20px;
+    font-weight: 500;
+    margin: 15px auto 10px;
+}
+
+.appreciation-card strong {
+    font-style: italic;
+}
+
+.memory-card small,
+.appreciation-card small {
+    display: block;
+    font-size: 11px;
+    color: #927648;
+}
+
+.emotional-message {
+    max-width: 780px;
+    min-height: 130px;
+    margin: 30px auto;
+    padding: 20px;
+
+    font-family: 'Cormorant Garamond', Georgia, serif;
+    font-size: clamp(25px, 3vw, 34px);
+    font-weight: 600;
+    font-style: italic;
+    line-height: 1.55;
+    color: var(--emerald);
+}
+
+.message-animation {
+    animation: revealContent .6s ease both;
+}
+
+.progress-track {
+    width: 220px;
+    max-width: 100%;
+    height: 5px;
+    margin: 15px auto;
+
+    background: rgba(33,79,62,.12);
+    border-radius: 10px;
+    overflow: hidden;
+}
+
+#memoryProgress,
+#appreciationProgress {
+    height: 100%;
+    width: 0;
+    border-radius: 10px;
+
+    background: linear-gradient(
+        90deg,
+        var(--green),
+        var(--gold)
+    );
+
+    transition: width .5s ease;
+}
+
+.counter {
+    font-size: 12px;
+    color: var(--green);
+}
+
+
+/* PAGE TRANSITIONS */
+
+#transition {
+    position: fixed;
+    inset: 0;
+    background: #f4edda;
+    opacity: 0;
+    pointer-events: none;
+    z-index: 999;
+    transition: opacity .5s ease;
+}
+
+#transition.visible {
+    opacity: 1;
+    pointer-events: auto;
+}
+
+.reveal {
+    opacity: 0;
+    animation: revealContent 1s ease forwards;
+}
+
+.reveal:nth-child(2) { animation-delay: .2s; }
+.reveal:nth-child(3) { animation-delay: .4s; }
+.reveal:nth-child(4) { animation-delay: .6s; }
+.reveal:nth-child(5) { animation-delay: .8s; }
+.reveal:nth-child(6) { animation-delay: 1s; }
+.reveal:nth-child(7) { animation-delay: 1.2s; }
+.reveal:nth-child(8) { animation-delay: 1.4s; }
+.reveal:nth-child(9) { animation-delay: 1.6s; }
+
+
+/* ANIMATIONS */
+
+@keyframes revealContent {
+    from {
+        opacity: 0;
+        transform: translateY(25px);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+@keyframes backgroundFlow {
+    0%,100% { background-position: 0% 50%; }
+    50% { background-position: 100% 50%; }
+}
+
+@keyframes gentleFloat {
+    0%,100% { transform: translateY(0); }
+    50% { transform: translateY(-12px); }
+}
+
+@keyframes sunlightMove {
+    from { transform: translate(0,0); }
+    to { transform: translate(-150px,120px); }
+}
+
+@keyframes particleFloat {
+    0% {
+        transform: translateY(110vh);
+        opacity: 0;
+    }
+    20%,80% { opacity: .7; }
+    100% {
+        transform: translateY(-10vh);
+        opacity: 0;
+    }
+}
+
+@keyframes leafFall {
+    from {
+        transform: translate(0,-60px) rotate(0);
+    }
+    to {
+        transform: translate(90px,115vh) rotate(360deg);
+    }
+}
+
+
+/* MOBILE */
+
+@media (max-width: 768px) {
+
+    .page {
+        padding: 35px 20px;
+    }
+
+    .eyebrow {
+        font-size: 9px;
+        letter-spacing: 2px;
+    }
+
+    .memory-grid,
+    .appreciation-grid {
+        grid-template-columns: repeat(2,minmax(0,1fr));
+        gap: 12px;
+    }
+
+    .memory-card,
+    .appreciation-card {
+        min-height: 160px;
+        padding: 20px 10px;
+    }
+
+    .memory-card strong,
+    .appreciation-card strong {
+        font-size: 17px;
+    }
+
+    .emotional-message {
+        font-size: 25px;
+        padding: 10px;
+    }
+
+    .primary-button {
+        font-size: 13px;
+        padding: 15px 22px;
+    }
+
+    .sunlight {
+        width: 500px;
+        height: 500px;
+    }
+}
+
+@media (prefers-reduced-motion: reduce) {
+
+    *, *::before, *::after {
+        animation: none !important;
+        transition: none !important;
+        scroll-behavior: auto !important;
+    }
+
+    .reveal {
+        opacity: 1;
+    }
+
+    #goldParticles,
+    #floatingLeaves {
+        display: none;
+    }
+}

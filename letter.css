@@ -1,0 +1,295 @@
+
+@import url('https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@1,500;1,600;1,700&family=Dancing+Script:wght@500;600;700&display=swap');
+
+
+/* LETTER BACKGROUND */
+
+#letterPage {
+    background:
+        radial-gradient(
+            ellipse at top right,
+            rgba(224, 195, 126, .22),
+            transparent 55%
+        ),
+        radial-gradient(
+            ellipse at bottom left,
+            rgba(132, 169, 140, .22),
+            transparent 60%
+        );
+
+    padding: 65px 7% 45px;
+}
+
+
+/* LETTER CONTAINER */
+
+.letter-experience {
+    position: relative;
+    width: 100%;
+    max-width: 850px;
+    margin: auto;
+    text-align: center;
+    animation: letterEntrance 1.5s ease both;
+}
+
+.letter-top-label {
+    font-family: "Poppins", sans-serif;
+    font-size: 10px;
+    letter-spacing: 4px;
+    color: #927648;
+    margin-bottom: 30px;
+}
+
+
+/* LETTER HEADING */
+
+.letter-heading {
+    font-family: "Cormorant Garamond", Georgia, serif;
+    font-style: italic;
+    font-weight: 600;
+    font-size: clamp(38px, 6vw, 75px);
+    color: #214f3e;
+    line-height: 1.3;
+}
+
+.letter-golden-line {
+    width: 120px;
+    height: 2px;
+    margin: 25px auto;
+
+    background: linear-gradient(
+        90deg,
+        transparent,
+        #b99b62,
+        transparent
+    );
+}
+
+
+/* LETTER CONTROLS */
+
+.letter-controls {
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 12px;
+    margin: 25px auto 45px;
+}
+
+.letter-controls button {
+    font-family: "Poppins", sans-serif;
+    font-size: 11px;
+    color: #52765d;
+
+    border: 1px solid rgba(185, 155, 98, .65);
+    border-radius: 30px;
+
+    background: rgba(255, 250, 240, .65);
+
+    padding: 10px 20px;
+    cursor: pointer;
+
+    transition: .3s ease;
+}
+
+.letter-controls button:hover {
+    background: #214f3e;
+    color: #fffaf0;
+    transform: translateY(-2px);
+}
+
+
+/* TYPEWRITER LETTER */
+
+#typedLetter {
+    font-family: "Cormorant Garamond", Georgia, serif;
+    font-style: italic;
+    font-weight: 600;
+
+    font-size: clamp(25px, 3.2vw, 35px);
+    line-height: 1.65;
+
+    color: #315e48;
+
+    max-width: 790px;
+    min-height: 130px;
+
+    margin: auto;
+    overflow-wrap: break-word;
+}
+
+#typedLetter p {
+    margin: 0 auto 32px;
+    font: inherit;
+    line-height: inherit;
+    color: inherit;
+}
+
+#typedLetter .letter-highlight {
+    font-weight: 700;
+    color: #927648;
+}
+
+#typedLetter .letter-new-year {
+    font-size: clamp(34px, 5vw, 52px);
+    font-weight: 700;
+    color: #214f3e;
+    margin: 45px auto;
+}
+
+#typedLetter .letter-signature {
+    font-family: "Dancing Script", cursive;
+    font-size: clamp(42px, 6vw, 65px);
+    font-weight: 700;
+    color: #214f3e;
+    margin-top: 15px;
+}
+
+
+/* BLINKING CURSOR */
+
+#typedLetter .typing-active::after {
+    content: "";
+    display: inline-block;
+    width: 2px;
+    height: .85em;
+    margin-left: 4px;
+    vertical-align: -.05em;
+    background: #b99b62;
+
+    animation: letterCursor .85s infinite;
+}
+
+@keyframes letterCursor {
+    0%, 100% {
+        opacity: 1;
+    }
+
+    50% {
+        opacity: 0;
+    }
+}
+
+
+/* LETTER ENDING */
+
+#letterEnding {
+    margin: 35px auto 15px;
+    animation: letterEntrance 1s ease both;
+}
+
+.letter-closing-line {
+    width: 160px;
+    height: 1px;
+
+    background: linear-gradient(
+        90deg,
+        transparent,
+        #b99b62,
+        transparent
+    );
+
+    margin: 35px auto;
+}
+
+
+/* SECRET P.S. */
+
+#letterPS {
+    font-family: "Cormorant Garamond", Georgia, serif;
+    font-size: clamp(25px, 3vw, 33px);
+    font-style: italic;
+    font-weight: 600;
+
+    color: #52765d;
+
+    line-height: 1.65;
+    max-width: 650px;
+
+    margin: 35px auto;
+    padding: 25px 15px;
+
+    animation: letterEntrance 1.2s ease both;
+}
+
+#letterNext {
+    margin-top: 30px;
+}
+
+#letterBack {
+    margin-top: 35px;
+}
+
+
+/* ANIMATIONS */
+
+@keyframes letterEntrance {
+    from {
+        opacity: 0;
+        transform: translateY(20px);
+    }
+
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+
+/* MOBILE RESPONSIVENESS */
+
+@media (max-width: 768px) {
+
+    #letterPage {
+        padding: 45px 22px 30px;
+    }
+
+    .letter-top-label {
+        font-size: 9px;
+        letter-spacing: 2px;
+        margin-bottom: 20px;
+    }
+
+    .letter-heading {
+        font-size: 42px;
+    }
+
+    .letter-controls {
+        gap: 8px;
+        margin-bottom: 30px;
+    }
+
+    .letter-controls button {
+        font-size: 10px;
+        padding: 9px 15px;
+    }
+
+    #typedLetter {
+        font-size: 26px;
+        line-height: 1.6;
+    }
+
+    #typedLetter p {
+        margin-bottom: 27px;
+    }
+
+    #letterPS {
+        font-size: 26px;
+    }
+}
+
+
+/* REDUCED MOTION SUPPORT */
+
+@media (prefers-reduced-motion: reduce) {
+
+    .letter-experience,
+    #letterEnding,
+    #letterPS {
+        animation: none;
+    }
+
+    #typedLetter .typing-active::after {
+        animation: none;
+    }
+}
